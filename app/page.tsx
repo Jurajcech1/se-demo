@@ -8,7 +8,7 @@ export default function Home() {
 
         {/* DEMO EDIT: change this headline text live during the demo */}
         <h1 className="text-4xl font-semibold leading-tight tracking-tight sm:text-6xl">
-          Ship changes your team can see — instantly.
+          Ship cha
         </h1>
 
         <p className="max-w-xl text-lg leading-8 text-zinc-400">
