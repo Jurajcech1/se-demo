@@ -6,7 +6,7 @@ set -euo pipefail
 # repeated. Safe and idempotent: it can be run even when there is nothing to
 # clean up and when no remote is configured.
 
-BRANCH="demo-change"
+BRANCH="demo/headline"
 
 echo "Resetting demo to a clean main..."
 
